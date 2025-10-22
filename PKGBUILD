@@ -1,6 +1,6 @@
 pkgname=imath
-pkgver=3.2.1
-pkgrel=1
+pkgver=3.2.2
+pkgrel=2
 pkgdesc="A C++ and python library of 2D and 3D vector, matrix, and math operations for computer graphics"
 arch=('x86_64')
 url="https://www.openexr.com"
@@ -16,7 +16,7 @@ makedepends=(
     'python-numpy'
 )
 source=(https://github.com/AcademySoftwareFoundation/Imath/releases/download/v${pkgver}/Imath-${pkgver}.tar.gz)
-sha256sums=(8e016fd33f240acacd457fcf9a2a0473e68aed57897fa4e27bc02a278aab23f8)
+sha256sums=(0f5a783b424f374e6f27ec8b0c73130e89b08814ac8fa2e84fd7fe0b05862c53)
 
 build() {
     cd Imath-${pkgver}
